@@ -1,6 +1,6 @@
 # 👋 Bonjour, je suis Yousr Ben Salem
 
-🎓 **Ingénieure en Génie Logiciel | Développeuse Full Stack | Passionnée d'IA et de Data**
+🎓 **Ingénieure en Génie Logiciel | Développeur Full Stack | Passionnée d'IA et de Data**
 
 Je suis une **ingénieure logicielle** passionnée de Tunisie, spécialisée dans le **développement web et mobile**, avec un vif intérêt pour **l'IA, le deep learning et les technologies cloud**.
 Après l'obtention de mon diplôme en Génie Logiciel, j'ai travaillé sur plusieurs projets concrets combinant **le web, le mobile et les systèmes d'IA**, en suivant toujours des méthodologies agiles comme **SCRUM**.
@@ -9,7 +9,7 @@ Après l'obtention de mon diplôme en Génie Logiciel, j'ai travaillé sur plusi
 
 ## 💼 À propos de moi
 
-- 💻 Développeuse Full Stack expérimentée avec **MERN, NestJS, Next.js**
+- 💻 Développeur Full Stack expérimentée avec **MERN, NestJS, Next.js**
 - 🤖 J'ai développé un **modèle de deep learning (CNN)** pour la détection de pneumonie intégré à une application web
 - 📱 J'ai créé une **application mobile bilingue (FR/AR)** avec intégration d'un chatbot utilisant **Dialogflow ES**
 - 🧠 Formatrice et mentor en **JavaScript, React, Node.js** et **frameworks web modernes**
